@@ -1,1 +1,1 @@
-1
+I would like to thank the open source project @material/web.
