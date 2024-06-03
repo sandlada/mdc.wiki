@@ -16,11 +16,14 @@ npm install @glare-labs/ui
 ```
 
 # Import
-Introduce the following dependencies in main.ts of your vue project:
-+ Components
-+ CSS
+There are many ways to use the UI. This document will introduce two ways to use the UI:
++ Global import
++ ESM import
 
+## Global import
 ```typescript
-import '@glare-labs/ui'
+import { registerComponents } from '@glare-labs/ui'
 import '@glare-labs/ui/css'
 ```
+
+## ESM Import
