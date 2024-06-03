@@ -1,16 +1,15 @@
-# Welcome to Wiki
-Here is @glare-labs/ui wiki homepage.
+_This repository was heavily influenced by @material/web, thanks to @material/web._
 
 |Page|Link|
 |:--|:--|
+|Installation||
+|Documents||
 |Roadmap||
 
-## What is this repo?
-_This repository was heavily influenced by @material/web, thanks to @material/web._
-
+# What is this repo?
 This code repository is an implementation of Material Design 3.Since Google officially provides MD implementation that can be used on all platforms, this code repository **only provides support for Vue3**.
 
-## Is it reliable?
+# Is it reliable?
 Unfortunately, this repository **is not reliable**.
 
 + If you are a personal developer and use it for fun, no problem.
