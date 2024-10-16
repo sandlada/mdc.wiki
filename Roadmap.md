@@ -11,9 +11,26 @@ _Goals marked as Done are deleted periodically._
 # Component
 |Component|Schedule|
 |:--|:--|
-|Card|🟡|
-|SegmentedButton|⚪|
-|NavigationDrawer|⚪|
-|NavigationRail|⚪|
-|Tabs|⚪|
-|||
+| Button | 🟢 |
+| Card | 🟡 |
+| Checkbox | 🟢 |
+| Chip | ⚪ |
+| Divider | 🟢 |
+| Dialog | ⚪ |
+| Elevation | 🟢 |
+| Fab | 🟢 |
+| IconButton | 🟢 |
+| Icon | 🟢 |
+| NavigationBar | 🟢 |
+| NavigationTab | 🟢 |
+| NavigationRail | 🟢 |
+| NavigationRailTab | 🟢 |
+| NavigationDrawer | ⚪ |
+| Progress | 🟢 |
+| Radio | 🟢 |
+| Ripple | 🟢 |
+| Switch | 🟢 |
+| SegmentedButton | ⚪ |
+| Typography | 🟢 |
+| Tabs | ⚪ |
+| TopAppbar | ⚪ |
