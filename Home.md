@@ -1,3 +1,6 @@
+![Vue MDC Logo](https://raw.githubusercontent.com/glare-labs/vue-mdc/refs/heads/main/docs/vue-mdc-cover.png)
+
+# Languages
 | Language | Link |
 | :-- | :-- |
 | 傳統中文 | |
