@@ -1,10 +1,9 @@
 _This repository was heavily influenced by @material/web, thanks to @material/web._
 
-|Page|Link|
-|:--|:--|
-|Installation||
-|Documents||
-|Roadmap||
+| Language | Link |
+| :-- | :-- |
+| 傳統中文 | |
+| English | |
 
 # What is this repo?
 This code repository is an implementation of Material Design 3.Since Google officially provides MD implementation that can be used on all platforms, this code repository **only provides support for Vue3**.
