@@ -6,16 +6,6 @@
 | 傳統中文 | |
 | English | |
 
-# What is this repo?
-This code repository is an implementation of Material Design 3.Since Google officially provides MD implementation that can be used on all platforms, this code repository **only provides support for Vue3**.
+**This document is currently being edited and will continue to be written in the future.**
 
-# Is it reliable?
-Unfortunately, this repository **is not reliable**.
-
-+ If you are a personal developer and use it for fun, no problem.
-+ If you are looking for a business solution, please do not choose this project.
-
-There are many alternatives to this repository:
-+ Vuetify
-+ @material/web
-+ mdc
+If you find any difficulty understanding and documentation errors, you are welcome to raise issues in any way.
