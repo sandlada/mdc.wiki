@@ -1,5 +1,3 @@
-_This repository was heavily influenced by @material/web, thanks to @material/web._
-
 | Language | Link |
 | :-- | :-- |
 | 傳統中文 | |
