@@ -1,11 +1,12 @@
-Here is the Roadmap, which will be updated with the progress of the repository.
+_Here is the Roadmap, which will be updated with the progress of the repository._
+
+# Components
 
 + ⚪ Not plan
 + 🔴 Designing
 + 🟡 Under Development
 + 🟢 Done
 
-# Components
 | Component | Schedule |
 | :-- | :-- |
 | Button | 🟢 |
@@ -33,3 +34,9 @@ Here is the Roadmap, which will be updated with the progress of the repository.
 | Tabs | ⚪ |
 | TopAppbar | ⚪ |
 | Tooltip | ⚪ |
+| Others... | ⚪ |
+
+# Other proposals
+
+* MD3 Design Kit
+* Modular import components and directives
