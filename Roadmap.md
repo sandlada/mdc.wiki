@@ -15,7 +15,7 @@ _Here is the Roadmap, which will be updated with the progress of the repository.
 | Checkbox | 🟢 |
 | Chip | ⚪ |
 | Divider | 🟢 |
-| Dialog | ⚪ |
+| Dialog | 🟢 |
 | Elevation | 🟢 |
 | Fab | 🟢 |
 | IconButton | 🟢 |
