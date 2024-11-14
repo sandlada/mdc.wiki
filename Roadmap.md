@@ -18,6 +18,7 @@ _Here is the Roadmap, which will be updated with the progress of the repository.
 | Dialog | 🟢 |
 | Elevation | 🟢 |
 | Fab | 🟢 |
+| FocusRing| 🟢 |
 | IconButton | 🟢 |
 | Icon | 🟢 |
 | NavigationBar | 🟢 |
